@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Duolingo-inspired colors -->
+    <color name="selectedCard">#E3F2FD</color>
+    <color name="correctMatch">#58CC02</color>
+    <color name="incorrectMatch">#FF4B4B</color>
+    <color name="progressGreen">#58CC02</color>
+    <color name="textPrimary">#3C3C3C</color>
+    <color name="textSecondary">#B0B0B0</color>
+</resources>

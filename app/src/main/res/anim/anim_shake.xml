@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Shake left and right -->
+    <translate
+        android:duration="50"
+        android:fromXDelta="0%"
+        android:interpolator="@android:anim/cycle_interpolator"
+        android:repeatCount="3"
+        android:toXDelta="2%" />
+</set>
